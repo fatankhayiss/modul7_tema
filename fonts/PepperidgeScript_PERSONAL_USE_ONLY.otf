@@ -1,0 +1,6 @@
+This is a placeholder for PepperidgeScript_PERSONAL_USE_ONLY.otf
+
+Please replace this file with the real font file downloaded from:
+https://www.dafont.com/pepperidge-script.font
+
+(Keeping a placeholder allows pubspec to reference the path during development.)
